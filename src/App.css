@@ -1,0 +1,100 @@
+.sudoku-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.sudoku-title {
+  font-size: 34px;
+  font-weight: bold;
+  color: #d42c32;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* The grid itself: 9 equal columns, dark background showing through
+   as thin 1px lines between cells via the gap. */
+.sudoku-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 1px;
+  background-color: #1d58ab;
+  border: 4px solid #8ca4c8;
+}
+
+.sudoku-cell {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #dccccc;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.sudoku-cell:focus {
+  background-color: #eff6ff;
+}
+
+/* Thicker borders to mark out each 3x3 subgrid */
+.border-left-thick {
+  border-left: 2px solid #a2b1c9;
+}
+
+.border-right-thick {
+  border-right: 2px solid #374151;
+}
+
+.border-top-thick {
+  border-top: 2px solid #374151;
+}
+
+.border-bottom-thick {
+  border-bottom: 2px solid #374151;
+}
+
+.sudoku-error {
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sudoku-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-solve {
+  background-color: #0c6f1d;
+  color: #ffffff;
+}
+
+.btn-solve:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-solve:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-clear {
+  background-color: #b64770;
+  color: #b2c1c6;
+}
+
+.btn-clear:hover {
+  background-color: #d1d5db;
+}
