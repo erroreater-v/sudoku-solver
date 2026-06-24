@@ -119,7 +119,7 @@ export default function SudokuSolver() {
   // ---- UI ----
   return (
     <div className="sudoku-page">
-      <h1 className="sudoku-title">Sudoku Solver</h1>
+      <h1 className="sudoku-title">Sudoku Solver by VANSH.DUBEY</h1>
 
       <div className="sudoku-grid">
         {board.map((rowArr, row) =>
@@ -158,10 +158,10 @@ export default function SudokuSolver() {
           disabled={isSolving}
           className="btn btn-solve"
         >
-          {isSolving ? "Solving..." : "Solve"}
+          {isSolving ? "Solving for vansh..." : "Solved yee vansh is happy"}
         </button>
 
-        <button onClick={handleClear} className="btn btn-clear">
+        <button onClick={handleClear} className="btn btn-clear for vansh">
           Clear
         </button>
       </div>
